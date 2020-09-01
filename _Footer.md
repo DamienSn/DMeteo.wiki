@@ -1,0 +1,1 @@
+French version : [github.com/DamienSn/DMeteo/wiki/Trouver-mon-id-de-ville](https://github.com/DamienSn/DMeteo/wiki/Trouver-mon-id-de-ville)
