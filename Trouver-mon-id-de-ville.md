@@ -1,5 +1,5 @@
 To find your city id, please do the followings steps : 
-* Go to [www.openwheathermap.org/find](https://www.openwheathermap.org/find)
+* Go to [www.openweathermap.org/find](https://www.openweathermap.org/find)
 * Enter your city in the cty entry
 * Click "Ok"
 * Look the url of the page who you will be redirect to
