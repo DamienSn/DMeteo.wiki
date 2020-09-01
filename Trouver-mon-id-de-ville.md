@@ -7,4 +7,4 @@ To find your city id, please do the followings steps :
 * Go back to DMeteo
 * Paste their on the id entry
 * Click "OK"
-* Wate a few seconds
+* Wait a few seconds
