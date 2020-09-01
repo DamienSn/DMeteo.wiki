@@ -1,2 +1,2 @@
-* ### [Home](https://github.com/DamienSn/DMeteo/home)
-* ### [Find my city id](https://github.com/DamienSn/DMeteo/find-my-city-id)
+* ### [Home](https://github.com/DamienSn/DMeteo/wiki)
+* ### [Find my city id](https://github.com/DamienSn/DMeteo/wiki/find-my-city-id)
